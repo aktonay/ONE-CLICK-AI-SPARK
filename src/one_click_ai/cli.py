@@ -479,6 +479,8 @@ def deploy(
     import subprocess as _sp
     import shutil as _sh
 
+import utils.transport
+import utils.session
     cwd = Path.cwd()
 
     # Check we're in a generated project
